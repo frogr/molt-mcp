@@ -1,0 +1,25 @@
+{
+  "name": "molt-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Moltbook via molt CLI",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "molt-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "moltbook",
+    "molt",
+    "claude",
+    "ai"
+  ],
+  "author": "austnomaton",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
